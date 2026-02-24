@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f3f3;
+}
+
+.contenedor-principal {
+    width: 640px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #9e9e9e;
+}
+
+.encabezado {
+    margin-bottom: 25px;
+}
+
+.fila {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+}
+
+label {
+    width: 75px;
+}
+
+input[type="number"] {
+    width: 130px;
+    padding: 6px;
+    border: 1px solid #cfcfcf;
+}
+
+.n1 {
+    background-color: royalblue;
+    color: #fff;
+    font-weight: bold;
+}
+
+.n3 {
+    color: red;
+    font-weight: bold;
+}
+
+.n4 {
+    background-color: #FFF176;
+    font-weight: bold;
+}
+
+.area-botones {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 8px 28px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+.calcular {
+    background-color: #0d6efd;
+}
+
+.limpiar {
+    background-color: #198754;
+}
+
+.resultado {
+    margin-top: 25px;
+}
+
+    .resultado input {
+        width: 130px;
+        padding: 6px;
+        background-color: #e6e6e6;
+        border: 1px solid #cfcfcf;
+    }
